@@ -1,2 +1,2 @@
-# G8S1-science-ch2-facebook
-03-114國中自然2上課本CH2-臉書版
+# ancient-social-ui
+李白社群媒體介面（FB/IG/LINE）模擬，用於教學
